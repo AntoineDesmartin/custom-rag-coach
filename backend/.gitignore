@@ -1,0 +1,48 @@
+# === Python / Backend ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.log
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Build & cache
+*.egg-info/
+.eggs/
+*.manifest
+*.spec
+
+# Data & indexes
+transcriptions_videos/
+data/index/*
+data/processed/*
+
+# Local env files
+.env
+.env.local
+.env.*.local
+
+# === Node / Frontend ===
+node_modules/
+dist/
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.vscode/
+
+# Cache
+.cache/
+.tmp/
+.DS_Store
+
+# OS-specific
+Thumbs.db
