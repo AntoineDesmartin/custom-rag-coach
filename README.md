@@ -5,6 +5,10 @@ This repository contains **a Python backend (FastAPI + FAISS + Mistral API)** an
 
 ---
 
+![texte alternatif](./images/monimage.png)
+
+---
+
 ## ✨ Features
 
 - **Ingest** `.txt` files (transcripts) → clean → **chunk** (with overlap).
@@ -166,6 +170,7 @@ Sources are hidden by default.
 
 
 # Enjoy 🥦
+
 
 
 
