@@ -155,16 +155,17 @@ Built with **React** + **Vite** + **Tailwind v4**.
 
 Minimal **chat interface**:
 
-Chat bubbles (indigo = user, white = assistant)
+- Chat bubbles (indigo = user, white = assistant)
 
-**Markdown rendering** (lists, bold…)
+- **Markdown rendering** (lists, bold…)
 
-Sticky input, auto-scroll, **live streaming via SSE**
+- Sticky input, auto-scroll, **live streaming via SSE**
 
 Sources are hidden by default.
 
 
 
 # Enjoy 🥦
+
 
 
