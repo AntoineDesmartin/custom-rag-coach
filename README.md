@@ -1,4 +1,4 @@
-# Custom RAG Coach 
+# Custom RAG Nutrition Coach 
 
 A minimal, clean **RAG (Retrieval-Augmented Generation)** chatbot to answer questions from **YouTube transcripts**.  
 This repository contains **a Python backend (FastAPI + FAISS + Mistral API)** and **a React frontend (Vite + Tailwind v4)**.
