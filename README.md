@@ -81,7 +81,7 @@ FORCE_API_ONLY=true
 
 4) **Add transcripts**
 ```powershell
-Drop your .txt files into backend/transcriptions_videos/.
+Create a directory backend/transcriptions_videos/ and drop your .txt files into it
 ```
 5) **Ingest + build FAISS index**:
 ```powershell
