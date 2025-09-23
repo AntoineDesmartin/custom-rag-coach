@@ -22,7 +22,7 @@ This repository contains **a Python backend (FastAPI + FAISS + Mistral API)** an
 ---
 
 ## 🧭 Architecture
-
+```
 ├─ backend/
 │ ├─ src/
 │ │ ├─ config.py # paths, models, chunk sizes, thresholds
@@ -43,7 +43,7 @@ This repository contains **a Python backend (FastAPI + FAISS + Mistral API)** an
 │ ├─ App.tsx, main.tsx, index.css
 ├─ package.json, vite.config, …
 └─ .env
-
+```
 
 ---
 
@@ -91,7 +91,7 @@ python -m src.ingest
 
 6) **Quick test (CLI)**:
 ```powershell
-python -m src.rag_cli "Give me 5 healthy high-protein breakfast ideas." --top-k 8 --threshold 0.08
+python -m src.rag_cli "Give me 5 healthy high-protein breakfast ideas."
 ```
 
 7) **Run FastAPI server**:
@@ -109,7 +109,6 @@ cd frontend
 npm install
 ```
 
-
 2) **.env (in frontend/)**:
 ```powershell
 VITE_API_URL=http://localhost:8000
@@ -126,7 +125,7 @@ npm run dev
 ```powershell
 POST /chat
 ```
-# Request
+**Request**
 ```powershell
 {
   "question": "Your question here",
@@ -136,7 +135,7 @@ POST /chat
 }
 ```
 
-# Response
+**Response**
 ```powershell
 {
   "answer": "…",
@@ -150,6 +149,7 @@ GET /chat/stream?question=...
 ```
 - SSE (Server-Sent Events)
 - Sends multiple ```powershell data: { "delta": "…" }``` messages, then finishes with:
+
 ```powershell data: { "done": true, "answer": "…", "sources": [...] }```
 
 
@@ -168,23 +168,6 @@ Sticky input, auto-scroll, **live streaming via SSE**
 
 Sources are hidden by default.
 
-## 🚀 Deployment
-
-- **Backend**:
-
-Run with ```powershell uvicorn src.api:app``` (behind Nginx/Gunicorn)
-
-Use ```powershell--host 0.0.0.0``` to expose
-
-Configure ```powershell.env``` on server
-
-- **Frontend**:
-
-Build with ```npm run build``` → deploy ```dist/``` to Netlify/Vercel/Nginx
-
-Ensure ```VITE_API_URL``` points to your public backend
 
 
-
-
-# Enjoy 🚀
+# Enjoy 🥦
