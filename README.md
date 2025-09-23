@@ -1,4 +1,4 @@
-# Custom RAG Coach — Monorepo
+# Custom RAG Coach 
 
 A minimal, clean **RAG (Retrieval-Augmented Generation)** chatbot to answer questions from **YouTube transcripts**.  
 This repository contains **a Python backend (FastAPI + FAISS + Mistral API)** and **a React frontend (Vite + Tailwind v4)**.
@@ -166,4 +166,5 @@ Sources are hidden by default.
 
 
 # Enjoy 🥦
+
 
