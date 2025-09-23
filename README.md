@@ -123,65 +123,66 @@ npm run dev
 
 ## 🔌 API Endpoints
 
+```powershell
 POST /chat
-
-Request
-
+```
+# Request
+```powershell
 {
   "question": "Your question here",
   "top_k": 5,
   "threshold": 0.05,
   "strict": false
 }
+```
 
-
-Response
-
+# Response
+```powershell
 {
   "answer": "…",
   "sources": [
     {"source":"video1.txt","local_chunk_id":3,"score":0.63,"text":"…"}
   ]
 }
-
+```
+```powershell
 GET /chat/stream?question=...
-
-SSE (Server-Sent Events)
-
-Sends multiple data: { "delta": "…" } messages, then finishes with:
-data: { "done": true, "answer": "…", "sources": [...] }
+```
+- SSE (Server-Sent Events)
+- Sends multiple ```powershell data: { "delta": "…" }``` messages, then finishes with:
+```powershell data: { "done": true, "answer": "…", "sources": [...] }```
 
 
 
 ## 🎨 Frontend UI
 
-Built with React + Vite + Tailwind v4.
+Built with **React** + **Vite** + **Tailwind v4**.
 
-Minimal chat interface:
+Minimal **chat interface**:
 
 Chat bubbles (indigo = user, white = assistant)
 
-Markdown rendering (lists, bold…)
+**Markdown rendering** (lists, bold…)
 
-Sticky input, auto-scroll, live streaming via SSE
+Sticky input, auto-scroll, **live streaming via SSE**
 
 Sources are hidden by default.
 
 ## 🚀 Deployment
 
-# Backend:
+- **Backend**:
 
-Run with uvicorn src.api:app (behind Nginx/Gunicorn)
+Run with ```powershell uvicorn src.api:app``` (behind Nginx/Gunicorn)
 
-Use --host 0.0.0.0 to expose
+Use ```powershell--host 0.0.0.0``` to expose
 
-Configure .env on server
+Configure ```powershell.env``` on server
 
-# Frontend:
+- **Frontend**:
 
-Build with npm run build → deploy dist/ to Netlify/Vercel/Nginx
+Build with ```npm run build``` → deploy ```dist/``` to Netlify/Vercel/Nginx
 
-Ensure VITE_API_URL points to your public backend
+Ensure ```VITE_API_URL``` points to your public backend
 
 
 
