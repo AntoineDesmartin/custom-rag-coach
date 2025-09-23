@@ -12,7 +12,6 @@ This repository contains **a Python backend (FastAPI + FAISS + Mistral API)** an
 - **FAISS vector index** for similarity search (cosine/IP).
 - **Retrieval** top-k with similarity scores.
 - **LLM generation** via **Mistral API** (pay-as-you-go).  
-  👉 **No local fallback model**.
 - **FastAPI backend**:  
   - `POST /chat` (single response)  
   - `GET /chat/stream` (SSE streaming)
@@ -52,7 +51,6 @@ This repository contains **a Python backend (FastAPI + FAISS + Mistral API)** an
 - **Python** 3.11+  
 - **Node** 18+ (or 20+) and **npm** 9+  
 - A **Mistral API key** (pay-as-you-go)  
-- On Windows: **PowerShell** is recommended
 
 ---
 
@@ -75,9 +73,6 @@ python -m pip install -r requirements.txt
 MISTRAL_API_KEY=mi_xxx_your_key_here
 MISTRAL_MODEL=mistral-small-latest
 FORCE_API_ONLY=true
-
-# Optional: CORS for frontend dev
-CORS_ALLOW_ORIGINS=http://localhost:5173
 ```
 
 4) **Add transcripts**
@@ -171,3 +166,4 @@ Sources are hidden by default.
 
 
 # Enjoy 🥦
+
